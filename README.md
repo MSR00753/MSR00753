@@ -1,7 +1,5 @@
 # Mustak Shahriar Rahman
 
-[![GitHub profile card for Mustak Shahriar Rahman](https://githubcard.com/MSR00753.svg)](https://githubcard.com/MSR00753/card?utm_source=github&utm_medium=readme)
-
 **CSE undergraduate at AIUB · Full-stack web development · Dhaka, Bangladesh**
 
 I build web apps around everyday workflows, from tracking shared expenses to running a marketplace for handmade products. I enjoy working across the interface, database, and the tests that tie them together.
