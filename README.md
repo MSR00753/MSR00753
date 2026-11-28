@@ -6,8 +6,6 @@ I build database-backed applications with authentication, role-based workflows, 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/mustak-shahriar-rahman-b7a86b44b/)
 
-[![GitHub profile card for Mustak Shahriar Rahman](https://githubcard.com/MSR00753.svg)](https://githubcard.com/MSR00753/card?utm_source=github&utm_medium=readme)
-
 ## Featured projects
 
 ### HaatNoksha · Multi-vendor e-commerce
